@@ -1,0 +1,49 @@
+<div
+  *ngIf="isVisible"
+  [class]="getAlertClasses()"
+  role="alert"
+  [attr.aria-live]="type === 'error' ? 'assertive' : 'polite'">
+
+  <div class="alert-content">
+    <!-- Icon -->
+    <div *ngIf="showIcon" class="alert-icon">
+      <svg class="icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="getIcon()"></path>
+      </svg>
+    </div>
+
+    <!-- Content -->
+    <div class="alert-body">
+      <h4 *ngIf="title" class="alert-title">{{ title }}</h4>
+      <p *ngIf="message" class="alert-message">{{ message }}</p>
+      <ng-content></ng-content>
+    </div>
+
+    <!-- Action Button -->
+    <div *ngIf="actionClick.observed" class="alert-action">
+      <button
+        type="button"
+        class="action-btn"
+        (click)="onActionClick()">
+        <ng-content select="[slot=action]"></ng-content>
+      </button>
+    </div>
+
+    <!-- Close Button -->
+    <button
+      *ngIf="dismissible"
+      type="button"
+      class="alert-close"
+      (click)="dismiss()"
+      aria-label="Close alert">
+      <svg class="close-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Progress bar for auto-close -->
+  <div *ngIf="autoClose" class="alert-progress">
+    <div class="progress-bar" [style.animation-duration.ms]="autoCloseDelay"></div>
+  </div>
+</div>

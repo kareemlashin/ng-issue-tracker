@@ -1,0 +1,31 @@
+<!--  -->
+<app-alert
+  *ngIf="error"
+  [type]="'error'"
+  [title]="'Error'"
+  [message]="error"
+  [dismissible]="true"
+></app-alert>
+<ng-container *ngIf="loading">
+  <div class="d-grid" *ngFor="let item of [].constructor(20)">
+    <div *ngFor="let item of [].constructor(5)">
+      <app-skeleton type="text" width="100%"></app-skeleton>
+    </div>
+  </div>
+</ng-container>
+<ng-container *ngIf="!loading" >
+  <div class="d-grid grid-3 ">
+
+  <div *ngFor="let row of issuesData"  class="w-50">
+    <div >
+      <div >
+        <app-item-deatils
+          [hideLabel]="true"
+          [item]="row"
+        ></app-item-deatils>
+      </div>
+    </div>
+  </div>
+</div>
+
+</ng-container>

@@ -1,0 +1,30 @@
+<form [formGroup]="form">
+<div class="form-field" [class.has-error]="hasError()" [class.has-success]="hasSuccess()">
+  <label [class.required]="isRequired()">{{ field.label }}</label>
+
+  <div class="input-container">
+    <input
+      *ngIf="field.type === 'text'"
+      [formControlName]="field.name"
+      [placeholder]="'Enter ' + field.label.toLowerCase()"
+      [class.error]="hasError()" />
+
+    <textarea
+      *ngIf="field.type === 'textarea'"
+      [formControlName]="field.name"
+      [placeholder]="'Enter ' + field.label.toLowerCase()"
+      [class.error]="hasError()"></textarea>
+
+    <select
+      *ngIf="field.type === 'select'"
+      [formControlName]="field.name"
+      [class.error]="hasError()">
+      <option [value]="''">Select {{ field.label }}</option>
+      <option *ngFor="let opt of field.options" [value]="opt">{{ opt }}</option>
+    </select>
+  </div>
+
+  <span class="error">{{ getError(field.name) }}</span>
+  <span *ngIf="field.helpText && !hasError()" class="help-text">{{ field.helpText }}</span>
+</div>
+</form>

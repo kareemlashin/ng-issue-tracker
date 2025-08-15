@@ -1,0 +1,784 @@
+{
+  "issues": [
+    {
+      "id": "1g78",
+      "title": "Fix chart tooltip",
+      "description": "Tooltip shows incorrect values on hover",
+      "assignee": "Gina",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-17T00:00:00.000Z",
+      "updatedAt": "2025-08-17T00:00:00.000Z"
+    },
+    {
+      "id": "2h90",
+      "title": "Add export CSV",
+      "description": "Allow users to export table data as CSV",
+      "assignee": "Harry",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-17T00:30:00.000Z",
+      "updatedAt": "2025-08-17T00:30:00.000Z"
+    },
+    {
+      "id": "3i12",
+      "title": "Fix login captcha",
+      "description": "Captcha not validated on server side",
+      "assignee": "Isabel",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-17T01:00:00.000Z",
+      "updatedAt": "2025-08-17T01:00:00.000Z"
+    },
+    {
+      "id": "4j34",
+      "title": "Update footer links",
+      "description": "Add missing social media links",
+      "assignee": "Jackie",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-17T01:30:00.000Z",
+      "updatedAt": "2025-08-17T01:30:00.000Z"
+    },
+    {
+      "id": "5k56",
+      "title": "Fix calendar events",
+      "description": "Recurring events not showing correctly",
+      "assignee": "Kevin",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-17T02:00:00.000Z",
+      "updatedAt": "2025-08-17T02:00:00.000Z"
+    },
+    {
+      "id": "6l78",
+      "title": "Improve accessibility",
+      "description": "Add ARIA roles to forms and buttons",
+      "assignee": "Lara",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-17T02:30:00.000Z",
+      "updatedAt": "2025-08-17T02:30:00.000Z"
+    },
+    {
+      "id": "7m90",
+      "title": "Fix image upload",
+      "description": "Images larger than 5MB fail silently",
+      "assignee": "Matt",
+      "status": "todo",
+      "priority": "critical",
+      "createdAt": "2025-08-17T03:00:00.000Z",
+      "updatedAt": "2025-08-17T03:00:00.000Z"
+    },
+    {
+      "id": "8n12",
+      "title": "Update notification settings",
+      "description": "Allow users to choose email or SMS notifications",
+      "assignee": "Nora",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-17T03:30:00.000Z",
+      "updatedAt": "2025-08-17T03:30:00.000Z"
+    },
+    {
+      "id": "9o34",
+      "title": "Fix date formatting",
+      "description": "Display date in user’s local timezone",
+      "assignee": "Oscar",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-17T04:00:00.000Z",
+      "updatedAt": "2025-08-17T04:00:00.000Z"
+    },
+    {
+      "id": "0p56",
+      "title": "Add search autocomplete",
+      "description": "Suggestions appear as user types",
+      "assignee": "Paula",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-17T04:30:00.000Z",
+      "updatedAt": "2025-08-17T04:30:00.000Z"
+    },
+    {
+      "id": "1q78",
+      "title": "Fix scrollspy",
+      "description": "Active menu item not highlighting correctly",
+      "assignee": "Quinn",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-17T05:00:00.000Z",
+      "updatedAt": "2025-08-17T05:00:00.000Z"
+    },
+    {
+      "id": "2r90",
+      "title": "Optimize lazy loading",
+      "description": "Images and components load faster",
+      "assignee": "Rita",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-17T05:30:00.000Z",
+      "updatedAt": "2025-08-17T05:30:00.000Z"
+    },
+    {
+      "id": "3s12",
+      "title": "Fix dropdown keyboard navigation",
+      "description": "Users can’t navigate with arrow keys",
+      "assignee": "Sam",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-17T06:00:00.000Z",
+      "updatedAt": "2025-08-17T06:00:00.000Z"
+    },
+    {
+      "id": "4t34",
+      "title": "Add user avatars",
+      "description": "Display avatar images next to names",
+      "assignee": "Tina",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-17T06:30:00.000Z",
+      "updatedAt": "2025-08-17T06:30:00.000Z"
+    },
+    {
+      "id": "5u56",
+      "title": "Fix form reset",
+      "description": "Form fields don’t reset on cancel",
+      "assignee": "Umar",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-17T07:00:00.000Z",
+      "updatedAt": "2025-08-17T07:00:00.000Z"
+    },
+    {
+      "id": "6v78",
+      "title": "Update dashboard widgets",
+      "description": "Add new widgets for user metrics",
+      "assignee": "Vera",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-17T07:30:00.000Z",
+      "updatedAt": "2025-08-17T07:30:00.000Z"
+    },
+    {
+      "id": "7w90",
+      "title": "Fix password reset link",
+      "description": "Link expires immediately after generation",
+      "assignee": "Will",
+      "status": "done",
+      "priority": "critical",
+      "createdAt": "2025-08-17T08:00:00.000Z",
+      "updatedAt": "2025-08-17T08:00:00.000Z"
+    },
+    {
+      "id": "8x12",
+      "title": "Improve loading animation",
+      "description": "Smooth transition when fetching data",
+      "assignee": "Xena",
+      "status": "in_progress",
+      "priority": "low",
+      "createdAt": "2025-08-17T08:30:00.000Z",
+      "updatedAt": "2025-08-17T08:30:00.000Z"
+    },
+    {
+      "id": "9y34",
+      "title": "Fix tooltip position on mobile",
+      "description": "Tooltips cut off on small screens",
+      "assignee": "Yasmin",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-17T09:00:00.000Z",
+      "updatedAt": "2025-08-17T09:00:00.000Z"
+    },
+    {
+      "id": "0z56",
+      "title": "Add multi-language support",
+      "description": "Support English, Arabic, and French",
+      "assignee": "Zack",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-17T09:30:00.000Z",
+      "updatedAt": "2025-08-17T09:30:00.000Z"
+    },
+    {
+      "id": "1m78",
+      "title": "Fix tooltip alignment",
+      "description": "Tooltips overlap buttons on hover",
+      "assignee": "Mona",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T14:00:00.000Z",
+      "updatedAt": "2025-08-16T14:00:00.000Z"
+    },
+    {
+      "id": "2n90",
+      "title": "Add loading spinner",
+      "description": "Show spinner while fetching data",
+      "assignee": "Nabil",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2025-08-16T14:30:00.000Z",
+      "updatedAt": "2025-08-16T14:30:00.000Z"
+    },
+    {
+      "id": "3o12",
+      "title": "Fix 500 error on signup",
+      "description": "Server returns 500 for some users",
+      "assignee": "Omar",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-16T15:00:00.000Z",
+      "updatedAt": "2025-08-16T15:00:00.000Z"
+    },
+    {
+      "id": "4p34",
+      "title": "Improve form validation",
+      "description": "Add client-side validation for all inputs",
+      "assignee": "Patricia",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T15:30:00.000Z",
+      "updatedAt": "2025-08-16T15:30:00.000Z"
+    },
+    {
+      "id": "5q56",
+      "title": "Fix dropdown issue",
+      "description": "Dropdown closes unexpectedly on click",
+      "assignee": "Quincy",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T16:00:00.000Z",
+      "updatedAt": "2025-08-16T16:00:00.000Z"
+    },
+    {
+      "id": "6r78",
+      "title": "Update dependencies",
+      "description": "Update Node.js and NPM packages",
+      "assignee": "Rana",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T16:30:00.000Z",
+      "updatedAt": "2025-08-16T16:30:00.000Z"
+    },
+    {
+      "id": "7s90",
+      "title": "Fix sidebar collapse",
+      "description": "Sidebar doesn't collapse on mobile",
+      "assignee": "Samer",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T17:00:00.000Z",
+      "updatedAt": "2025-08-16T17:00:00.000Z"
+    },
+    {
+      "id": "8t12",
+      "title": "Improve search speed",
+      "description": "Search query is slow with large dataset",
+      "assignee": "Tamer",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-16T17:30:00.000Z",
+      "updatedAt": "2025-08-16T17:30:00.000Z"
+    },
+    {
+      "id": "9u34",
+      "title": "Fix header z-index",
+      "description": "Header overlaps dropdowns",
+      "assignee": "Ula",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T18:00:00.000Z",
+      "updatedAt": "2025-08-16T18:00:00.000Z"
+    },
+    {
+      "id": "0v56",
+      "title": "Add dark mode toggle",
+      "description": "User can switch between dark and light themes",
+      "assignee": "Vera",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T18:30:00.000Z",
+      "updatedAt": "2025-08-16T18:30:00.000Z"
+    },
+    {
+      "id": "1w78",
+      "title": "Fix pagination bug",
+      "description": "Next page not loading correctly",
+      "assignee": "William",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T19:00:00.000Z",
+      "updatedAt": "2025-08-16T19:00:00.000Z"
+    },
+    {
+      "id": "2x90",
+      "title": "Optimize images",
+      "description": "Compress images on homepage for faster load",
+      "assignee": "Xenia",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T19:30:00.000Z",
+      "updatedAt": "2025-08-16T19:30:00.000Z"
+    },
+    {
+      "id": "3y12",
+      "title": "Fix mobile menu",
+      "description": "Menu items hidden behind header",
+      "assignee": "Youssef",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T20:00:00.000Z",
+      "updatedAt": "2025-08-16T20:00:00.000Z"
+    },
+    {
+      "id": "4z34",
+      "title": "Add forgot password feature",
+      "description": "Allow users to reset password via email",
+      "assignee": "Zara",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T20:30:00.000Z",
+      "updatedAt": "2025-08-16T20:30:00.000Z"
+    },
+    {
+      "id": "5a56",
+      "title": "Fix scroll jump",
+      "description": "Page scroll jumps when loading content",
+      "assignee": "Aaron",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T21:00:00.000Z",
+      "updatedAt": "2025-08-16T21:00:00.000Z"
+    },
+    {
+      "id": "6b78",
+      "title": "Refactor authentication",
+      "description": "Simplify auth logic and token handling",
+      "assignee": "Bella",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-16T21:30:00.000Z",
+      "updatedAt": "2025-08-16T21:30:00.000Z"
+    },
+    {
+      "id": "7c90",
+      "title": "Fix broken links",
+      "description": "404 errors on FAQ and About pages",
+      "assignee": "Caleb",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T22:00:00.000Z",
+      "updatedAt": "2025-08-16T22:00:00.000Z"
+    },
+    {
+      "id": "8d12",
+      "title": "Add tooltips",
+      "description": "Show tooltips on all icons",
+      "assignee": "Dina",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T22:30:00.000Z",
+      "updatedAt": "2025-08-16T22:30:00.000Z"
+    },
+    {
+      "id": "9e34",
+      "title": "Fix notifications",
+      "description": "Notifications not appearing for new messages",
+      "assignee": "Eli",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T23:00:00.000Z",
+      "updatedAt": "2025-08-16T23:00:00.000Z"
+    },
+    {
+      "id": "0f56",
+      "title": "Update dashboard charts",
+      "description": "Add new metrics and update chart design",
+      "assignee": "Fay",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T23:30:00.000Z",
+      "updatedAt": "2025-08-16T23:30:00.000Z"
+    },
+    {
+      "id": "1s78",
+      "title": "Fix CSS grid issues",
+      "description": "Dashboard layout breaks on Safari",
+      "assignee": "Sam",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T04:00:00.000Z",
+      "updatedAt": "2025-08-16T04:00:00.000Z"
+    },
+    {
+      "id": "2t90",
+      "title": "Add pagination",
+      "description": "Implement pagination on users table",
+      "assignee": "Tina",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T04:30:00.000Z",
+      "updatedAt": "2025-08-16T04:30:00.000Z"
+    },
+    {
+      "id": "3u12",
+      "title": "Fix logout redirect",
+      "description": "Users stay on dashboard after logout",
+      "assignee": "Uma",
+      "status": "done",
+      "priority": "high",
+      "createdAt": "2025-08-16T05:00:00.000Z",
+      "updatedAt": "2025-08-16T05:00:00.000Z"
+    },
+    {
+      "id": "4v34",
+      "title": "Search filter bug",
+      "description": "Filters not applied correctly on search",
+      "assignee": "Victor",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T05:30:00.000Z",
+      "updatedAt": "2025-08-16T05:30:00.000Z"
+    },
+    {
+      "id": "5w56",
+      "title": "Fix modal focus",
+      "description": "Focus not set on first input in modal",
+      "assignee": "Wendy",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2025-08-16T06:00:00.000Z",
+      "updatedAt": "2025-08-16T06:00:00.000Z"
+    },
+    {
+      "id": "6x78",
+      "title": "Update README",
+      "description": "Add instructions for local setup",
+      "assignee": "Xander",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T06:30:00.000Z",
+      "updatedAt": "2025-08-16T06:30:00.000Z"
+    },
+    {
+      "id": "7y90",
+      "title": "Fix login validation",
+      "description": "Allow valid email formats",
+      "assignee": "Yara",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T07:00:00.000Z",
+      "updatedAt": "2025-08-16T07:00:00.000Z"
+    },
+    {
+      "id": "8z12",
+      "title": "Optimize SQL queries",
+      "description": "Reduce load on user endpoint",
+      "assignee": "Zane",
+      "status": "todo",
+      "priority": "critical",
+      "createdAt": "2025-08-16T07:30:00.000Z",
+      "updatedAt": "2025-08-16T07:30:00.000Z"
+    },
+    {
+      "id": "9a34",
+      "title": "Fix broken images",
+      "description": "Profile pictures not displaying correctly",
+      "assignee": "Alice B",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T08:00:00.000Z",
+      "updatedAt": "2025-08-16T08:00:00.000Z"
+    },
+    {
+      "id": "0b56",
+      "title": "Add unit tests",
+      "description": "Coverage missing for dashboard service",
+      "assignee": "Bob C",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T08:30:00.000Z",
+      "updatedAt": "2025-08-16T08:30:00.000Z"
+    },
+    {
+      "id": "1c78",
+      "title": "Fix scroll issue",
+      "description": "Sidebar scroll jumps on resize",
+      "assignee": "Charlie D",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T09:00:00.000Z",
+      "updatedAt": "2025-08-16T09:00:00.000Z"
+    },
+    {
+      "id": "2d90",
+      "title": "Implement dark theme",
+      "description": "Add toggle for dark/light mode",
+      "assignee": "Dana E",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T09:30:00.000Z",
+      "updatedAt": "2025-08-16T09:30:00.000Z"
+    },
+    {
+      "id": "3e12",
+      "title": "Fix toast notifications",
+      "description": "Notifications not disappearing automatically",
+      "assignee": "Ethan F",
+      "status": "in_progress",
+      "priority": "low",
+      "createdAt": "2025-08-16T10:00:00.000Z",
+      "updatedAt": "2025-08-16T10:00:00.000Z"
+    },
+    {
+      "id": "4f34",
+      "title": "Refactor API service",
+      "description": "Simplify HTTP methods and error handling",
+      "assignee": "Fiona G",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T10:30:00.000Z",
+      "updatedAt": "2025-08-16T10:30:00.000Z"
+    },
+    {
+      "id": "5g56",
+      "title": "Fix responsive tables",
+      "description": "Columns overflow on small screens",
+      "assignee": "George H",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T11:00:00.000Z",
+      "updatedAt": "2025-08-16T11:00:00.000Z"
+    },
+    {
+      "id": "6h78",
+      "title": "Add error logging",
+      "description": "Track errors to Sentry",
+      "assignee": "Holly I",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T11:30:00.000Z",
+      "updatedAt": "2025-08-16T11:30:00.000Z"
+    },
+    {
+      "id": "7i90",
+      "title": "Update dependencies",
+      "description": "Upgrade React and related libraries",
+      "assignee": "Ian J",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T12:00:00.000Z",
+      "updatedAt": "2025-08-16T12:00:00.000Z"
+    },
+    {
+      "id": "8j12",
+      "title": "Fix date picker bug",
+      "description": "Selecting a date sometimes resets form",
+      "assignee": "Jill K",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T12:30:00.000Z",
+      "updatedAt": "2025-08-16T12:30:00.000Z"
+    },
+    {
+      "id": "9k34",
+      "title": "Optimize images",
+      "description": "Compress hero images for faster load",
+      "assignee": "Kyle L",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T13:00:00.000Z",
+      "updatedAt": "2025-08-16T13:00:00.000Z"
+    },
+    {
+      "id": "0l56",
+      "title": "Fix broken links",
+      "description": "404s found in FAQ page",
+      "assignee": "Laura M",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2025-08-16T13:30:00.000Z",
+      "updatedAt": "2025-08-16T13:30:00.000Z"
+    },
+    {
+      "id": "7a12",
+      "title": "UI bug on login",
+      "description": "Login button misaligned on mobile view",
+      "assignee": "Alice",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-15T19:00:00.000Z",
+      "updatedAt": "2025-08-15T19:00:00.000Z"
+    },
+    {
+      "id": "3b34",
+      "title": "API timeout",
+      "description": "Requests to /api/users fail intermittently",
+      "assignee": "Bob",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-15T19:30:00.000Z",
+      "updatedAt": "2025-08-15T19:30:00.000Z"
+    },
+    {
+      "id": "4c56",
+      "title": "Add search feature",
+      "description": "Implement search in dashboard",
+      "assignee": "Charlie",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-15T20:00:00.000Z",
+      "updatedAt": "2025-08-15T20:00:00.000Z"
+    },
+    {
+      "id": "5d78",
+      "title": "Broken link in footer",
+      "description": "Terms & Conditions link broken",
+      "assignee": "David",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-15T20:30:00.000Z",
+      "updatedAt": "2025-08-15T20:30:00.000Z"
+    },
+    {
+      "id": "6e90",
+      "title": "Performance issue",
+      "description": "Dashboard loads slowly with 1000+ records",
+      "assignee": "Eve",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-15T21:00:00.000Z",
+      "updatedAt": "2025-08-15T21:00:00.000Z"
+    },
+    {
+      "id": "7f12",
+      "title": "Notification bug",
+      "description": "Email notifications not sent for new tasks",
+      "assignee": "Frank",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-15T21:30:00.000Z",
+      "updatedAt": "2025-08-15T21:30:00.000Z"
+    },
+    {
+      "id": "8g34",
+      "title": "Mobile layout fix",
+      "description": "Navbar overlaps content on iPhone 12",
+      "assignee": "Grace",
+      "status": "done",
+      "priority": "high",
+      "createdAt": "2025-08-15T22:00:00.000Z",
+      "updatedAt": "2025-08-15T22:00:00.000Z"
+    },
+    {
+      "id": "9h56",
+      "title": "Error handling for API",
+      "description": "Display friendly message when API fails",
+      "assignee": "Hank",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-15T22:30:00.000Z",
+      "updatedAt": "2025-08-15T22:30:00.000Z"
+    },
+    {
+      "id": "1i78",
+      "title": "Add dark mode",
+      "description": "Implement dark theme toggle",
+      "assignee": "Ivy",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2025-08-15T23:00:00.000Z",
+      "updatedAt": "2025-08-15T23:00:00.000Z"
+    },
+    {
+      "id": "2j90",
+      "title": "Database migration",
+      "description": "Migrate users table to new schema",
+      "assignee": "Jack",
+      "status": "in_progress",
+      "priority": "critical",
+      "createdAt": "2025-08-15T23:30:00.000Z",
+      "updatedAt": "2025-08-15T23:30:00.000Z"
+    },
+    {
+      "id": "3k12",
+      "title": "Fix 404 page",
+      "description": "Custom 404 page shows plain text",
+      "assignee": "Kate",
+      "status": "done",
+      "priority": "low",
+      "createdAt": "2025-08-16T00:00:00.000Z",
+      "updatedAt": "2025-08-16T00:00:00.000Z"
+    },
+    {
+      "id": "4l34",
+      "title": "Improve logging",
+      "description": "Add context to error logs",
+      "assignee": "Leo",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2025-08-16T00:30:00.000Z",
+      "updatedAt": "2025-08-16T00:30:00.000Z"
+    },
+    {
+      "id": "5m56",
+      "title": "Session timeout bug",
+      "description": "Users not logged out after inactivity",
+      "assignee": "Mia",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2025-08-16T01:00:00.000Z",
+      "updatedAt": "2025-08-16T01:00:00.000Z"
+    },
+    {
+      "id": "6n78",
+      "title": "Update dependencies",
+      "description": "Update Angular and RxJS versions",
+      "assignee": "Nate",
+      "status": "done",
+      "priority": "medium",
+      "createdAt": "2025-08-16T01:30:00.000Z",
+      "updatedAt": "2025-08-16T01:30:00.000Z"
+    },
+    {
+      "id": "7o90",
+      "title": "Accessibility fixes",
+      "description": "Add ARIA labels and improve tab order",
+      "assignee": "Olivia",
+      "status": "todo",
+      "priority": "high",
+      "createdAt": "2025-08-16T02:00:00.000Z",
+      "updatedAt": "2025-08-16T02:00:00.000Z"
+    },
+    {
+      "id": "8p12",
+      "title": "Refactor components",
+      "description": "Split large component into smaller ones",
+      "assignee": "Paul",
+      "status": "in_progress",
+      "priority": "medium",
+      "createdAt": "2025-08-16T02:30:00.000Z",
+      "updatedAt": "2025-08-16T02:30:00.000Z"
+    },
+    {
+      "id": "9q34",
+      "title": "Fix memory leak",
+      "description": "Subscriptions not unsubscribed on destroy",
+      "assignee": "Quinn",
+      "status": "done",
+      "priority": "critical",
+      "createdAt": "2025-08-16T03:00:00.000Z",
+      "updatedAt": "2025-08-16T03:00:00.000Z"
+    },
+    {
+      "id": "0r56",
+      "title": "Optimize images",
+      "description": "Compress images to reduce load time",
+      "assignee": "Rachel",
+      "status": "todo",
+      "priority": "low",
+      "createdAt": "2025-08-16T03:30:00.000Z",
+      "updatedAt": "2025-08-16T03:30:00.000Z"
+    }
+  ]
+}

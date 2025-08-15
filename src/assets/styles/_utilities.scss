@@ -1,0 +1,48 @@
+.font-bold {
+  font-weight: 700;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.items-center {
+  align-items: center;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-end {
+  align-items: flex-end;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-content-between{
+  justify-content: space-between;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.flex-1 {
+  flex: 1;
+}
+
+.py-20 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  min-height: 85vh;
+}
+
+.px-10 {
+  padding-inline-start: 20px;
+  padding-inline-end: 20px;
+}

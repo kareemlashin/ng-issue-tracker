@@ -1,0 +1,8 @@
+<div class="item-field" [routerLink]=" item.title !='actions'?link:'' " (click)="actionGo(item.value,item.id)" >
+  <div *ngIf="!hideLabel">
+    {{item.title}}
+  </div>
+  <div [class]="item.title + '-' + item.value + ' ' +item.title ">
+    {{getValue(item.value)}}
+  </div>
+</div>

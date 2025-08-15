@@ -1,0 +1,31 @@
+<app-alert
+*ngIf="error"
+[type]="'error'"
+[title]="'Error'"
+[message]="error"
+[dismissible]="true"
+></app-alert>
+<div class="py-2 font-bold font-size-20">
+  {{pageTitle}}
+</div>
+<form [formGroup]="form">
+
+  <app-dynamic-input
+    *ngFor="let field of fields"
+    [field]="field"
+    [form]="form"
+    [isSubmitted]="isSubmitted"
+  ></app-dynamic-input>
+  <div class="d-flex gap-10" *ngIf="!loading">
+    <button
+      class="btn btn-primary"
+      *ngIf="!loading"
+      (click)="onSubmit()"
+      type="submit"
+    >
+      Submit
+    </button>
+    <button class="btn btn-primary" (click)="onCancel()">back ...</button>
+  </div>
+  <app-loading *ngIf="loading"></app-loading>
+</form>
